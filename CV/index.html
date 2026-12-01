@@ -140,7 +140,7 @@
 
   <section>
   <h2>Recognition</h2>
-<ul><li><strong>Covestro (FPT customer)</strong> — recognition for the ML Engine re-architecture (CIM: rule-based → ML prediction).</li><li><strong>FSU (Strategic Unit) Leader</strong> — recognized as <strong>AI Champion</strong> for Agentic SDLC.</li><li><strong>SBI-FPT</strong> — sponsor endorsement for a delivered 2-week Agentic SDLC course.</li></ul>
+<ul><li><strong>Covestro (FPT customer)</strong> — recognition for the ML Engine re-architecture (CIM: rule-based → ML prediction).</li><li><strong>FSU (Strategic Unit) Leader</strong> — recognized as <strong>AI Champion</strong> for Agentic SDLC.</li><li><strong>SBI-FPT</strong> — sponsor endorsement for a delivered 2-week Agentic SDLC course.</li><li><strong>Hitachi High-Tech</strong> — sponsor endorsement for the 3-day Databricks course and the POC that followed; <strong>CSS 100</strong>.</li></ul>
   </section>
 
   <section>
@@ -149,13 +149,61 @@
       <h3>FPT Software — <span class="org">AI Scientist / Data Engineer</span></h3>
       <p class="meta">Oct 2024 – Present</p>
       <p>Design and deliver data platforms and AI systems end-to-end for enterprise clients across concurrent engagements — semiconductors, specialty chemicals, payments and precision instruments — owning architecture from ingestion and modelling through to production serving, and acting as technical lead on teams of 5–12. Originator of the <strong>Cross-HAT</strong> agentic-SDLC method used on GreenCSR.</p>
-      <p>#### Hitachi High-Tech — Databricks AI/Data Capability POC · Sep – Oct 2026 Architect of the POC and instructor of the accompanying Databricks course, customer-facing throughout; advised HHT on which platform capabilities and which use case were most worth proving.</p>
+      <div class="project">
+        <h4>Hitachi High-Tech — Databricks AI/Data Capability POC · Sep – Oct 2026</h4>
+      <p>Architect of the POC and instructor of the accompanying Databricks course, customer-facing throughout; advised HHT on which platform capabilities and which use case were most worth proving.</p>
       <ul>
         <li><strong>Multimodal ingestion</strong> — a large internal document corpus (text, spreadsheets, transcripts, images and engineering drawings) piped through Unity Catalog and Delta tables on Lakeflow into one queryable index. Rather than a CLIP-style joint encoder, per-asset <strong>VLM or text agents</strong> route the content and a <strong>HyDE</strong> step projects text into the visual embedding space — one index, all modalities.</li>
         <li><strong>Agentic retrieval</strong> — retrieval exposed to agents <strong>as a tool</strong>, iterated over multiple steps instead of single-shot retrieve-then-rerank.</li>
         <li><strong>Cross-cloud agent interop</strong> — <strong>Google's A2A protocol</strong> connects Azure AI Foundry agents to Databricks agents, so a Foundry-side agent can drive ingest or retrieval executed on Databricks; surfaced through <strong>Databricks Apps</strong> on Mosaic AI and Foundation Model APIs.</li>
         <li><strong>Outcome</strong> — sponsor-endorsed; <strong>CSS 100</strong>; phase-2 engagement under discussion.</li>
       </ul>
+      </div>
+      <div class="project">
+        <h4>GreenCSR — Agentic SDLC / Cross-HAT · Viettel</h4>
+      <p>Delivered a CSR platform for Viettel, a large Vietnamese payment provider, in <strong>3 months against a 300 man-month / 9-month estimate</strong> — <strong>36 man-months</strong> and <strong>$3,000</strong> in token cost — leading <strong>9 engineers</strong>.</p>
+      <ul>
+        <li><strong>Defined the Cross-HAT operating model</strong> — the tech lead owns the invariants (architecture, division of work, API contracts); every developer owns their own agents (a HAT = one developer + their agents); coordination runs through a versioned <strong>git-native wiki</strong> across authority layers, facts climbing only by explicit promotion. <strong>No new tooling introduced.</strong></li>
+        <li><strong>Held the thesis against pressure from above</strong> to wrap the method in a heavyweight tool — the leverage is human judgment plus a shared context substrate, not software-enforced workflow.</li>
+        <li><strong>Adoption on the ground</strong> — developers work the same codebase without friction, and <strong>new developers contribute on day 1</strong> with agents carrying comprehension.</li>
+        <li><strong>Taught it forward</strong> as a <strong>2-week Agentic SDLC course for SBI-FPT</strong> (sponsor-endorsed), plus ongoing coaching.</li>
+      </ul>
+      </div>
+      <div class="project">
+        <h4>CIM — rule-based → ML growth planning · Covestro</h4>
+      <p>A world-leading chemical manufacturer ran growth planning on a <strong>McKinsey-designed rule-based engine</strong>; rejected suggestions ran high. I argued the data could predict within-customer growth better than hand-written rules, and set the direction to replace it with an ML engine.</p>
+      <ul>
+        <li><strong>30% reduction in suggestion rejection</strong> without changing the user interface or retraining users — better rationale attached to each suggestion, so adoption came without relearning.</li>
+        <li><strong>Won influence without authority</strong> — reversed an incumbent consultancy's design by making the technical and low-disruption case, not by escalation.</li>
+        <li>Owned the end-to-end direction: multi-source ingestion, data-quality validation, feature engineering, real-time serving on a modern lakehouse; relational schema over <strong>millions of records</strong> with <strong>sub-second</strong> queries. Led <strong>5 Data &amp; AI Scientists</strong> as player-coach.</li>
+      </ul>
+      </div>
+      <div class="project">
+        <h4>Manufacturing Initiative — semiconductor telemetry · Azure Databricks</h4>
+      <ul>
+        <li>Designed and delivered scalable AI/ML pipelines over real manufacturing telemetry: high-volume IoT ingestion with timestamp normalisation, sensor-drift handling, missing-data imputation, late-arriving events; plus keyword×document matching at <strong>sub-second</strong> latency.</li>
+        <li>Delivered <strong>3 production AI applications</strong> and a semantic search platform with data-quality monitoring and alerting. Led <strong>12 engineers</strong>; owned data lake architecture, ETL/ELT and governance.</li>
+      </ul>
+      </div>
+      <div class="project">
+        <h4>Unified Search — embedding-model selection</h4>
+      <ul>
+        <li>Systematised embedding-model evaluation: refactored ingestion and normalised schemas so a new model can be adopted <strong>without schema changes</strong>, and built a judgment-collection pipeline over thousands of real queries.</li>
+        <li>Shipped production-grade with edge-case test coverage and schema/recovery documentation.</li>
+      </ul>
+      </div>
+      <div class="project">
+        <h4>Voice of Employee — internal LLM insights</h4>
+      <ul>
+        <li>Built an internal sentiment and topic pipeline over employee feedback with leadership dashboards; findings informed HR initiatives.</li>
+      </ul>
+      </div>
+      <div class="project">
+        <h4>Migration Pathfinder — secure on-prem AI tooling</h4>
+      <ul>
+        <li>Built a fact-finding tool for cloud-migration assessments that runs on-prem on sensitive data, so pre-sales analysis never requires data to leave the customer.</li>
+      </ul>
+      </div>
     </div>
     <div class="entry">
       <h3>BioTuring, Inc. — <span class="org">Algorithm Engineer</span></h3>
